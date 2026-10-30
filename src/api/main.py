@@ -26,6 +26,8 @@ from src.database import (
 from src.predict import predict
 
 
+import utils.transport
+import utils.session
 class RecordPayload(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
